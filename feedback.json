@@ -3,11 +3,14 @@
   "starred_papers": [],
   "sent_history": [],
   "explored_paths": [
-    "(redundancy OR restructuring) AND (worker protection OR social plan)",
-    "(whistleblower protection) AND (dismissal OR retaliation)",
-    "(public procurement) AND (social clause OR labor standards)",
-    "(long-term care) AND (aging population OR social security)",
+    "(social dialogue) AND (crisis OR pandemic response)",
     "(digital nomad) AND (employment law OR tax implications)",
-    "(right to strike) AND (essential services OR comparative law)"
+    "(public procurement) AND (social clause OR labor standards)",
+    "(right to strike) AND (essential services OR comparative law)",
+    "(long-term care) AND (aging population OR social security)",
+    "(union organizing) AND (digital platform OR tech workers)",
+    "(whistleblower protection) AND (dismissal OR retaliation)",
+    "(universal basic income) AND (welfare OR social protection)",
+    "(redundancy OR restructuring) AND (worker protection OR social plan)"
   ]
 }
