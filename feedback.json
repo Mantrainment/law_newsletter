@@ -3,14 +3,17 @@
   "starred_papers": [],
   "sent_history": [],
   "explored_paths": [
-    "(social dialogue) AND (crisis OR pandemic response)",
     "(digital nomad) AND (employment law OR tax implications)",
-    "(public procurement) AND (social clause OR labor standards)",
-    "(right to strike) AND (essential services OR comparative law)",
     "(long-term care) AND (aging population OR social security)",
+    "(public procurement) AND (social clause OR labor standards)",
+    "(social dialogue) AND (crisis OR pandemic response)",
     "(union organizing) AND (digital platform OR tech workers)",
+    "(climate change) AND (occupational health OR heat stress workers)",
+    "(hybrid work) AND (labor regulation OR legal framework)",
+    "(redundancy OR restructuring) AND (worker protection OR social plan)",
     "(whistleblower protection) AND (dismissal OR retaliation)",
-    "(universal basic income) AND (welfare OR social protection)",
-    "(redundancy OR restructuring) AND (worker protection OR social plan)"
+    "(right to strike) AND (essential services OR comparative law)",
+    "(supply chain) AND (forced labor OR human rights due diligence)",
+    "(universal basic income) AND (welfare OR social protection)"
   ]
 }
